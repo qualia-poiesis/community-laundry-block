@@ -32,3 +32,13 @@ artifacts:
   gtop_q42: "dist/community-laundry-block-gtop.q42"
   index_q42: "dist/index.q42"
   artefact_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:62211a7e5cc58a15c158e3007dde12b3a4e31102a30a53264db2b3ce08a816d8"
+  pre_upgrade_sha256: "62211a7e5cc58a15c158e3007dde12b3a4e31102a30a53264db2b3ce08a816d8"
