@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 54592,
-    "path": "\\\\?\\C:\\github\\poiesis\\community-laundry-block\\dist\\community-laundry-block.10d",
+    "path": "\\/?/<workspace>/poiesis/community-laundry-block/dist/community-laundry-block.10d",
     "sha256": "02ab793cab7f9a9c18aa68696c3491da7bc145a65ba343d15d1a0b12b1af1ef3"
   },
   "textures": {
