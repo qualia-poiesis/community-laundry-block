@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 97856,
-    "path": "\\\\?\\C:\\github\\poiesis\\community-laundry-block\\dist\\community-laundry-block.10d",
+    "path": "community-laundry-block/dist/community-laundry-block.10d",
     "sha256": "8a482415d858b73aadebee9b63e7d8996c6583dda9e92eee853a7492066387a3"
   },
   "textures": {
     "asset_key": "outputs/community-laundry-block.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\community-laundry-block\\dist\\community-laundry-block.hmc",
+    "hmc_path": "community-laundry-block/dist/community-laundry-block.hmc",
     "hmc_sha256": "94bdfcc21e2d04ba771ff1bebdbedf85ff456d624b0747457749980aa8342357",
     "requested": 0,
     "resident": 0
